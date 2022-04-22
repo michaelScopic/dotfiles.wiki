@@ -2,7 +2,7 @@
 
 If you already have git installed, you can simply run this command: `git clone https://github.com/michaelScopic/dotfiles.git`
 
-If you **don't** have git installed, you can download this repo as a .zip file.
+If you **don't** have git installed, you can download this repo as a `.zip` file and extract it to somewhere.
 
 ## Important notes:
 These dotfiles are tested on my Linux machine (running openSUSE Tumbleweed). 
