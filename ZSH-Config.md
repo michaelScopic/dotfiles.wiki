@@ -2,7 +2,7 @@
 
 # IMPORTANT!: the `pluginInstall.sh` script is not completely flawless, and still has some issues. I will try to iron that out soon.
 
-## Files in `dotfiles/zsh` (basically what you see when you run `ls -a`:
+## Files in `dotfiles/zsh` (basically what you see when you run `ls -a` in the directory):
 * `.aaa.txt` (this is a trimmed portion of my `.zshrc` file, I will talk about this soon.)
 * `.p10k.zsh` (this is my entire config file for the powerlevel10k prompt)
 * `.zshrc` (this is my entire zsh config file)
