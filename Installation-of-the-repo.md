@@ -1,12 +1,20 @@
 # Installation:
 
-If you already have git installed, you can simply run this command: `git clone https://github.com/michaelScopic/dotfiles.git`
+If you already have git installed, you can simply run this command:
+ ```
+git clone https://github.com/michaelScopic/dotfiles.git
+```
 
-If you **don't** have git installed, you can download this repo as a `.zip` file and extract it to somewhere.
+If you **don't** have git installed, you can [install it](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and run the above command. 
+
+Or if you're a lazy ass, you can just [download this repo as a zip file](https://github.com/michaelScopic/dotfiles/archive/refs/heads/main.zip)  and extract it to somewhere.
 
 ## Important notes:
-These dotfiles are tested on my Linux machine (running openSUSE Tumbleweed). 
+These dotfiles are tested on my Linux machine running openSUSE Tumbleweed. 
+This **will** work on other Linux distros (like Ubuntu, Arch, Fedora, Gentoo, etc.), and **NO** compatibility errors should arise.
 
-I do not know if they will work (or work the way they should) out of the box on Mac. (Both Mac and Linux are Unix based, so should (?) possibly work, but I can't guarantee it, nor can I test it)  
+In the extremely rare event that there are errors (which would be rarer than my dad returning with the milk), DM me on Discord for help: Michael_Scopic.sh#0102
 
-I **highly doubt** this will work out of the box in Windows without a bunch of tweaks. You are on your own for that, as I do not use Windows anymore (I only use it when I have no other choice), but I could *try* to help you with it. 
+I do not know if they will work (or work the way they should) out of the box on Mac. Although Mac and Linux are both Unix based, Apple (being Apple) configures and tweaks their OS to behave differently, so I can't guarantee that it works, nor can I test it. If it works, that's great. If it doesn't work, maybe try smashing your head on your keyboard and desperately look how to fix whatever the issue is. 
+
+**This most definitely NOT work on Windows!!** (unless your brain cells are bigger than your future, and you somehow get it to work. Tell me how that goes 😅) 
