@@ -2,7 +2,7 @@
 
 # IMPORTANT!: the `pluginInstall.sh` script is not completely flawless, and still has some issues. I will try to iron that out soon.
 
-## Files in `dotfiles/zsh`:
+## Files in `dotfiles/zsh` (basically what you see when you run `ls -a`:
 * `.aaa.txt` (this is a trimmed portion of my `.zshrc` file, I will talk about this soon.)
 * `.p10k.zsh` (this is my entire config file for the powerlevel10k prompt)
 * `.zshrc` (this is my entire zsh config file)
@@ -21,3 +21,5 @@ It is still **highly** suggested to review your new zshrc and look at what I app
 This file is intended for people who use the [powerlevel10k](https://github.com/romkatv/powerlevel10k) prompt.
 
 If you want to replace your `.p10k.zsh` file with mine, go for it, but I do not know if that can potentially cause problems. I'd imagine it wouldn't, but do so at your own risk. 
+
+## `pluginInstall.sh`
