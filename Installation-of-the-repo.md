@@ -10,9 +10,25 @@ If you **don't** have git installed, you can [install it](https://git-scm.com/bo
 
 Or if you're a lazy ass, you can just [download this repo as a zip file](https://github.com/michaelScopic/dotfiles/archive/refs/heads/main.zip)  and extract it to somewhere.
 
-## Dependencies
+# Dependencies
 <pre>neovim latte-dock kitty neofetch zsh</pre>
 (This is kinda useless)
+### Debian/Ubnutu users can install them with this:
+```
+sudo apt-get install neovim latte-dock kitty neofetch zsh curl
+```
+### Arch (btw) users can install them with this:
+```
+sudo pacman -S neovim latte-dock kitty neofetch zsh curl
+```
+### Fedora (and RPM based distros) can use this:
+```
+sudo dnf install neovim latte-dock kitty neofetch zsh curl
+```
+### openSUSE users can do this:
+```
+sudo zypper in neovim latte-dock kitty neofetch zsh curl
+```
 
 ## Important notes:
 These dotfiles are tested on my Linux machine running openSUSE Tumbleweed. 
