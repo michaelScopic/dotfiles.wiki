@@ -4,10 +4,15 @@ If you already have git installed, you can simply run this command:
  ```
 git clone https://github.com/michaelScopic/dotfiles.git
 ```
+And then copy the folders with the needed configs in your `~/.config/` folder.
 
 If you **don't** have git installed, you can [install it](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and run the above command. 
 
 Or if you're a lazy ass, you can just [download this repo as a zip file](https://github.com/michaelScopic/dotfiles/archive/refs/heads/main.zip)  and extract it to somewhere.
+
+## Dependencies
+<pre>neovim latte-dock kitty neofetch zsh</pre>
+(This is kinda useless)
 
 ## Important notes:
 These dotfiles are tested on my Linux machine running openSUSE Tumbleweed. 
