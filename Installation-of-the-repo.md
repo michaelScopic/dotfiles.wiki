@@ -15,19 +15,19 @@ Or if you're a lazy ass, you can just [download this repo as a zip file](https:/
 (This is kinda useless)
 ### Debian/Ubnutu:
 ```
-sudo apt-get install neovim latte-dock kitty neofetch zsh curl
+sudo apt-get install neovim latte-dock kitty neofetch zsh curl git
 ```
 ### Arch (btw):
 ```
-sudo pacman -S neovim latte-dock kitty neofetch zsh curl
+sudo pacman -S neovim latte-dock kitty neofetch zsh curl git
 ```
 ### Fedora (and RPM based distros):
 ```
-sudo dnf install neovim latte-dock kitty neofetch zsh curl
+sudo dnf install neovim latte-dock kitty neofetch zsh curl git
 ```
 ### openSUSE:
 ```
-sudo zypper in neovim latte-dock kitty neofetch zsh curl
+sudo zypper in neovim latte-dock kitty neofetch zsh curl git
 ```
 
 ## Important notes:
