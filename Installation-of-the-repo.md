@@ -13,19 +13,19 @@ Or if you're a lazy ass, you can just [download this repo as a zip file](https:/
 # Dependencies
 <pre>neovim latte-dock kitty neofetch zsh</pre>
 (This is kinda useless)
-### Debian/Ubnutu users can install them with this:
+### Debian/Ubnutu:
 ```
 sudo apt-get install neovim latte-dock kitty neofetch zsh curl
 ```
-### Arch (btw) users can install them with this:
+### Arch (btw):
 ```
 sudo pacman -S neovim latte-dock kitty neofetch zsh curl
 ```
-### Fedora (and RPM based distros) can use this:
+### Fedora (and RPM based distros):
 ```
 sudo dnf install neovim latte-dock kitty neofetch zsh curl
 ```
-### openSUSE users can do this:
+### openSUSE:
 ```
 sudo zypper in neovim latte-dock kitty neofetch zsh curl
 ```
