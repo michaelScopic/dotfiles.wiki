@@ -17,7 +17,7 @@ Or if you're a lazy ass, you can just [download this repo as a zip file](https:/
 ```
 sudo apt-get install neovim latte-dock kitty neofetch zsh curl git
 ```
-### Arch (btw):
+### Arch btw:
 ```
 sudo pacman -S neovim latte-dock kitty neofetch zsh curl git
 ```
