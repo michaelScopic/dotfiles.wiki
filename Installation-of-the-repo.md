@@ -13,22 +13,49 @@ Or if you're a lazy ass, you can just [download this repo as a zip file](https:/
 # Dependencies
 <pre>neovim latte-dock kitty neofetch zsh</pre>
 (This is kinda useless)
-### Debian/Ubnutu:
-```
+<details>
+<summary>Debian/Ubuntu:</summary>
+
+```sh
 sudo apt-get install neovim latte-dock kitty neofetch zsh curl git
 ```
-### Arch btw:
-```
+</details>
+
+<details>
+<summary>Arch (btw):</summary>
+
+```sh
 sudo pacman -S neovim latte-dock kitty neofetch zsh curl git
 ```
-### Fedora (and RPM based distros):
-```
+</details>
+
+<details>
+<summary>Fedora (and RPM based distros):</summary>
+
+```sh
 sudo dnf install neovim latte-dock kitty neofetch zsh curl git
 ```
-### openSUSE:
-```
+</details>
+
+<details>
+
+<summary>openSUSE:</summary>
+
+```sh
 sudo zypper in neovim latte-dock kitty neofetch zsh curl git
 ```
+</details>
+
+<details>
+<summary>Other distro:</summary>
+
+```
+The Linux philosophy is ‘Laugh in the face of danger’.
+Oops. Wrong One. ‘Do it yourself’.
+
+- Linus Torvalds
+```
+</details>
 
 ## Important notes:
 These dotfiles are tested on my Linux machine running openSUSE Tumbleweed. 
