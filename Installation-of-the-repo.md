@@ -52,7 +52,8 @@ sudo zypper in neovim latte-dock kitty neofetch zsh curl git
 
 > The Linux philosophy is ‘Laugh in the face of danger’.
 > Oops. Wrong One. ‘Do it yourself’.
-> - Linus Torvalds
+> 
+> \- Linus Torvalds
 
 </details>
 
