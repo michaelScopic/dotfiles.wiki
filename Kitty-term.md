@@ -1,4 +1,8 @@
 # This page is dedicated to the Kitty terminal
+
+## Preview:
+![kitty terminal](https://github.com/michaelScopic/dotfiles/blob/main/assets/kittyPreview.png)
+
 ## Prerequisites
 ```
 kitty
