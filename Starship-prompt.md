@@ -1,5 +1,8 @@
 # This page is dedicated to the Starship prompt.
 
+## Preview:
+![starship prompt](https://github.com/michaelScopic/dotfiles/blob/main/assets/starshipPreview.png)
+
 ## Prerequisites:
 * [starship](https://starship.rs/guide/#🚀-installation)
 * A nerd font. I use [CaskaydiaCove Nerd Font](https://github.com/ryanoasis/nerd-fonts/releases/download/v2.2.2/CascadiaCode.zip) (optional)
