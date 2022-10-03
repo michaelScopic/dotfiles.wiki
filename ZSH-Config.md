@@ -4,7 +4,6 @@
 zsh 
 git
 ```
-You will also need [CaskaydiaCove Nerd Font](https://github.com/ryanoasis/nerd-fonts/releases/download/v2.2.2/CascadiaCode.zip) installed
   
 ## Contents in `dotfiles/zsh`:
 * `ArchLabs_zshrc` (the default zshrc in ArchLabs, I based my personal zshrc from this.)
