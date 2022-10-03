@@ -6,4 +6,6 @@ Welcome to the dotfiles wiki!
 
 [Kitty](https://github.com/michaelScopic/dotfiles/wiki/Kitty-term)
 
-[starship](https://github.com/michaelScopic/dotfiles/wiki/Starship-prompt)
+[Starship prompt](https://github.com/michaelScopic/dotfiles/wiki/Starship-prompt)
+
+[htop](https://github.com/michaelScopic/dotfiles/wiki/htop)
