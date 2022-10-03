@@ -11,13 +11,13 @@ If you **don't** have git installed, you can [install it](https://git-scm.com/bo
 Or if you're a lazy ass, you can just [download this repo as a zip file](https://github.com/michaelScopic/dotfiles/archive/refs/heads/main.zip)  and extract it to somewhere.
 
 # Dependencies
-<pre>neovim latte-dock kitty neofetch zsh</pre>
+<pre>neovim kitty neofetch zsh</pre>
 (This is kinda useless)
 <details>
 <summary>Debian/Ubuntu:</summary>
 
 ```sh
-sudo apt-get install neovim latte-dock kitty neofetch zsh curl git
+sudo apt-get install neovim kitty neofetch zsh curl git
 ```
 </details>
 
@@ -25,7 +25,7 @@ sudo apt-get install neovim latte-dock kitty neofetch zsh curl git
 <summary>Arch (btw):</summary>
 
 ```sh
-sudo pacman -S neovim latte-dock kitty neofetch zsh curl git
+sudo pacman -S neovim kitty neofetch zsh curl git
 ```
 </details>
 
@@ -33,7 +33,7 @@ sudo pacman -S neovim latte-dock kitty neofetch zsh curl git
 <summary>Fedora (and RPM based distros):</summary>
 
 ```sh
-sudo dnf install neovim latte-dock kitty neofetch zsh curl git
+sudo dnf install neovim kitty neofetch zsh curl git
 ```
 </details>
 
@@ -42,7 +42,7 @@ sudo dnf install neovim latte-dock kitty neofetch zsh curl git
 <summary>openSUSE:</summary>
 
 ```sh
-sudo zypper in neovim latte-dock kitty neofetch zsh curl git
+sudo zypper in neovim kitty neofetch zsh curl git
 ```
 </details>
 
