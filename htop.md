@@ -1,4 +1,4 @@
-# This page is dedicated to the Kitty terminal
+# This page is dedicated to the htop configuration
 
 ## Preview:
 ![htop preview](https://github.com/michaelScopic/dotfiles/blob/main/assets/htopPreview.png)
