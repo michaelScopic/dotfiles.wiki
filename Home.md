@@ -1,6 +1,14 @@
 Welcome to the dotfiles wiki!
 
+# Installation:
+
+```sh
+git clone https://github.com/michaelScopic/dotfiles
+```
+
 # Quick shortcuts:
+
+[Install the dotfiles and requirements](https://github.com/michaelScopic/dotfiles/wiki/Installation-of-the-repo)
 
 [ZSH](https://github.com/michaelScopic/dotfiles/wiki/ZSH-Config)
 
