@@ -10,13 +10,13 @@ If you **don't** have git installed, you can [install it](https://git-scm.com/bo
 Or if you're a lazy ass, you can just [download this repo as a zip file](https://github.com/michaelScopic/dotfiles/archive/refs/heads/main.zip)  and extract it to somewhere.
 
 # Dependencies
-<pre> kitty neofetch zsh starship htop</pre>
+<pre> kitty neofetch zsh starship htop fzf exa lsd curl wget</pre>
 (This is kinda useless)
 <details>
 <summary>Debian/Ubuntu:</summary>
 
 ```sh
-sudo apt-get install kitty neofetch zsh curl git
+sudo apt-get install git kitty neofetch zsh curl wget htop fzf exa lsd 
 ```
 </details>
 
@@ -24,7 +24,7 @@ sudo apt-get install kitty neofetch zsh curl git
 <summary>Arch (btw):</summary>
 
 ```sh
-sudo pacman -S starship kitty neofetch zsh curl git
+sudo pacman -S starship kitty neofetch zsh curl wget git htop fzf exa lsd
 ```
 </details>
 
@@ -32,7 +32,7 @@ sudo pacman -S starship kitty neofetch zsh curl git
 <summary>Fedora (and RPM based distros):</summary>
 
 ```sh
-sudo dnf install neovim kitty neofetch zsh curl git
+sudo dnf install neovim kitty neofetch zsh curl wget git fzf exa lsd
 ```
 </details>
 
@@ -41,7 +41,7 @@ sudo dnf install neovim kitty neofetch zsh curl git
 <summary>openSUSE:</summary>
 
 ```sh
-sudo zypper in neovim kitty neofetch zsh curl git
+sudo zypper in neovim kitty neofetch zsh curl wget git fzf exa lsd
 ```
 </details>
 
