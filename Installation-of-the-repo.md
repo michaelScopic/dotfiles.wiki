@@ -32,8 +32,15 @@ sudo pacman -S starship kitty neofetch zsh curl wget git htop fzf exa lsd
 <summary>Fedora (and RPM based distros):</summary>
 
 ```sh
-sudo dnf install neovim kitty neofetch zsh curl wget git fzf exa lsd 
+sudo dnf install neovim kitty neofetch zsh curl wget git fzf exa 
+
+# Installing lsd
+wget https://github.com/Peltoche/lsd/releases/download/0.23.1/lsd_0.23.1_amd64.deb && sudo dpkg sudo dpkg -i lsd_0.23.1_amd64.deb
 ```
+Or if you want to use `yum` as the package manager front-end:
+```sh
+sudo yum install neovim kitty neofetch zsh curl wget git fzf exa lsd 
+``` 
 </details>
 
 <details>
