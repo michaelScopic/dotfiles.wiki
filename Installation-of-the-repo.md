@@ -16,7 +16,11 @@ Or if you're a lazy ass, you can just [download this repo as a zip file](https:/
 <summary>Debian/Ubuntu:</summary>
 
 ```sh
-sudo apt-get install git kitty neofetch zsh curl wget htop fzf exa lsd 
+sudo apt-get install git kitty neofetch zsh curl wget htop fzf exa
+
+
+# Installing lsd
+wget https://github.com/Peltoche/lsd/releases/download/0.23.1/lsd_0.23.1_amd64.deb && sudo dpkg sudo dpkg -i lsd_0.23.1_amd64.deb
 ```
 </details>
 
@@ -32,10 +36,7 @@ sudo pacman -S starship kitty neofetch zsh curl wget git htop fzf exa lsd
 <summary>Fedora (and RPM based distros):</summary>
 
 ```sh
-sudo dnf install neovim kitty neofetch zsh curl wget git fzf exa 
-
-# Installing lsd
-wget https://github.com/Peltoche/lsd/releases/download/0.23.1/lsd_0.23.1_amd64.deb && sudo dpkg sudo dpkg -i lsd_0.23.1_amd64.deb
+sudo dnf install neovim kitty neofetch zsh curl wget git fzf exa lsd
 ```
 Or if you want to use `yum` as the package manager front-end:
 ```sh
