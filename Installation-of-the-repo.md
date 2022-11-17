@@ -18,7 +18,6 @@ Or if you're a lazy ass, you can just [download this repo as a zip file](https:/
 ```sh
 sudo apt-get install git kitty neofetch zsh curl wget htop fzf exa
 
-
 # Installing lsd
 wget https://github.com/Peltoche/lsd/releases/download/0.23.1/lsd_0.23.1_amd64.deb && sudo dpkg sudo dpkg -i lsd_0.23.1_amd64.deb
 ```
