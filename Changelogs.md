@@ -2,6 +2,12 @@
 
 Here is my changelogs, to keep myself and others up to date of what has changed and what I'm doing. 
 
+## Feb 10, 2023
+
+- Deprecated `lsd`, fully switched to `exa`
+  - Removed `lsd` from being installed in `shell-install.sh`
+- Detected if terminal is a tty, and disable using icons if it is a tty
+
 ## Feb 6, 2023
 
 - Renamed config dir to `.config/`
